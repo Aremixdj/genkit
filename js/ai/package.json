@@ -34,7 +34,7 @@
     "json5": "^2.2.3",
     "node-fetch": "^3.3.2",
     "partial-json": "^0.1.7",
-    "uuid": "^10.0.0",
+    "uuid": "^14.0.0",
     "dotprompt": "^1.1.1"
   },
   "devDependencies": {
